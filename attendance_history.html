@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Attendance History</h2>
+    <a href="dashboard.html" class="logout">⬅ Back</a>
+</div>
+
+<div class="form-box">
+    <select id="historyEmp"></select>
+    <button onclick="loadAttendanceHistory()">View History</button>
+</div>
+
+<table id="historyTable">
+    <tr>
+        <th>Date</th>
+        <th>Status</th>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>

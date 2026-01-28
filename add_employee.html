@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add / Edit Employee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Add / Edit Employee</h2>
+    <a href="report.html" class="logout">⬅ Back</a>
+</div>
+
+<div class="form-box">
+    <input type="text" id="empName" placeholder="Full Name" required>
+    <input type="text" id="empDept" placeholder="Department" required>
+    <input type="text" id="empDesig" placeholder="Designation" required>
+    <input type="number" id="empSalary" placeholder="Monthly Salary" required>
+
+    <input type="email" id="empEmail" placeholder="Email" required>
+
+    <select id="empGender" required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <textarea id="empAddress" placeholder="Address" rows="3" required></textarea>
+
+    <input type="text" id="empPhone" placeholder="Phone Number" required>
+
+    <button onclick="addEmployee()">Save Employee</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

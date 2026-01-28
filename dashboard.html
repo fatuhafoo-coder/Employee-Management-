@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2><b>My Company Pvt Ltd</b> – Welcome <span id="welcomeUser"></span></h2>
+    <a href="#" class="logout" onclick="logout()">Logout</a>
+</div>
+
+<div class="counter-box">
+    <div class="counter-card blue">Total Employees <span id="totalEmp">0</span></div>
+    <div class="counter-card green">Present Today <span id="presentToday">0</span></div>
+    <div class="counter-card red">Absent Today <span id="absentToday">0</span></div>
+</div>
+
+<div class="dashboard-cards">
+    <a class="card blue" href="add_employee.html">➕ Add Employee</a>
+    <a class="card green" href="attendance.html">📅 Attendance</a>
+    <a class="card orange" href="salary.html">💰 Salary</a>
+    <a class="card purple" href="report.html">📊 Reports</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

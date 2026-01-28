@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar .logout {
+    color: #f1c40f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* LOGIN */
+.login-box {
+    width: 320px;
+    background: white;
+    padding: 25px;
+    margin: 120px auto;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* DASHBOARD CARDS */
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.card {
+    width: 220px;
+    height: 120px;
+    margin: 15px;
+    border-radius: 12px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.blue { background: linear-gradient(to right, #2193b0, #6dd5ed); }
+.green { background: linear-gradient(to right, #56ab2f, #a8e063); }
+.orange { background: linear-gradient(to right, #f7971e, #ffd200); }
+.purple { background: linear-gradient(to right, #8e2de2, #4a00e0); }
+.red { background: linear-gradient(to right, #cb2d3e, #ef473a); }
+
+/* COUNTERS */
+.counter-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.counter-card {
+    width: 200px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.counter-card span {
+    font-size: 32px;
+    display: block;
+    margin-top: 10px;
+}
+
+/* FORM BOX */
+.form-box {
+    width: 360px;
+    background: white;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 90%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form-box textarea {
+    resize: none;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* TABLE */
+table {
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+th {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.edit-btn { background: #2980b9; }
+.delete-btn { background: #c0392b; }
+
+/* RESET BUTTON */
+.reset-btn {
+    display: block;
+    margin: 20px auto;
+    background: #7f8c8d;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.developer-credit {
+    position: fixed;
+    bottom: 8px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+
+    font-size: 12px;
+    color: white;
+    opacity: 0.75;
+    font-family: Arial, sans-serif;
+    z-index: 9999;
+    pointer-events: none;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Mark Attendance</h2>
+    <a href="dashboard.html" class="logout">⬅ Back</a>
+</div>
+
+<div class="form-box">
+    <select id="attEmp"></select>
+
+    <input type="date" id="attDate">
+
+    <select id="attStatus">
+        <option value="Present">Present</option>
+        <option value="Half Day">Half Day</option>
+        <option value="Absent">Absent</option>
+    </select>
+
+    <select id="lateFlag">
+        <option value="No">On Time</option>
+        <option value="Yes">Late Entry</option>
+    </select>
+
+    <button onclick="markAttendance()">Save Attendance</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
